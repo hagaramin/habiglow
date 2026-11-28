@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Collection | Habiglow</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.jpeg" alt="Habiglow Logo"
+                     onerror="this.style.display='none'">
+                <span>Habi<span>glow.</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#categories">Categories</a></li>
+                <li><a href="category.html">Shop</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+
+            <a href="category.html" class="nav-btn">Explore Collection</a>
+
+            <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 7h12l-1 13H7L6 7z"/>
+                    <path d="M9 7a3 3 0 0 1 6 0"/>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+
+        </nav>
+    </header>
+
+
+    <!-- Category Products -->
+    <section class="products category-page section-padding">
+
+        <div class="section-heading">
+            <a href="index.html#categories" class="back-link">← Back to categories</a>
+            <h2 id="products-title">All Products</h2>
+            <p id="products-description">Discover our beautiful collection.</p>
+        </div>
+
+        <div class="filter-buttons" id="categoryLinks">
+            <a class="filter-btn" href="category.html" data-cat="all">All</a>
+            <a class="filter-btn" href="category.html?cat=accessories" data-cat="accessories">Accessories</a>
+            <a class="filter-btn" href="category.html?cat=bags" data-cat="bags">Bags</a>
+            <a class="filter-btn" href="category.html?cat=wallets" data-cat="wallets">Wallets</a>
+            <a class="filter-btn" href="category.html?cat=mugs" data-cat="mugs">Mugs</a>
+        </div>
+
+        <div class="product-grid">
+
+            <article class="product-card" data-category="accessories">
+                <div class="product-image">
+                    <img src="assets/images/earing.jpeg" alt="Earings">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Accessories</span>
+                    <h3>Earings</h3>
+                    <p class="price">EGP 200</p>
+                    <button class="order-btn" data-product="Earings">
+                        Add to Cart →
+                    </button>
+                </div>
+            </article>
+
+            
+            <article class="product-card" data-category="accessories">
+                <div class="product-image">
+                    <img src="assets/images/Drop necklace.jpeg" alt="Drop Necklace">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Accessories</span>
+                    <h3>Drop Necklace</h3>
+                    <p class="price">EGP 300</p>
+                    <button class="order-btn" data-product="Drop Necklace">
+                        Add to Cart →
+                    </button>
+                </div>
+            </article>
+
+            
+            <article class="product-card" data-category="accessories">
+                <div class="product-image">
+                    <img src="assets/images/rolex.jpeg" alt="Rolex">
+                    <span class="product-tag">Bestseller</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Accessories</span>
+                    <h3>Rolex</h3>
+                    <p class="price">EGP 900</p>
+                    <button class="order-btn" data-product="Rolex">
+                        Add to Cart →
+                    </button>
+                </div>
+            </article>
+
+            
+            <article class="product-card" data-category="accessories">
+                <div class="product-image">
+                    <img src="assets/images/pandora.jpeg" alt="Pandora">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Accessories</span>
+                    <h3>Pandora</h3>
+                    <p class="price">EGP 500</p>
+                    <button class="order-btn" data-product="Pandora">
+                        Add to Cart →
+                    </button>
+                </div>
+            </article>
+
+
+            <article class="product-card" data-category="bags">
+                <div class="product-image">
+                    <img src="assets/images/Elegant bag.jpeg" alt="Elegant Bag">
+                    <span class="product-tag">Bestseller</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Bags</span>
+                    <h3>Elegant Bag</h3>
+                    <p class="price">EGP 1000</p>
+                    <button class="order-btn" data-product="Elegant Bag">
+                        Add to Cart →
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="bags">
+                <div class="product-image">
+                    <img src="assets/images/casual bag.jpeg" alt="Casual Bag">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Bags</span>
+                    <h3>Casual Bag</h3>
+                    <p class="price">EGP 600</p>
+                    <button class="order-btn" data-product="Casual Bag">
+                        Add to Cart →
+                    </button>
+                </div>
+            </article>
+
+                <article class="product-card" data-category="bags">
+                <div class="product-image">
+                    <img src="assets/images/everday bag.jpeg" alt="Everyday Bag">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Bags</span>
+                    <h3>Everyday Bag</h3>
+                    <p class="price">EGP 800</p>
+                    <button class="order-btn" data-product="Everyday Bag">
+                        Add to Cart →
+                    </button>
+                </div>
+            </article>
+
+                <article class="product-card" data-category="bags">
+                <div class="product-image">
+                    <img src="assets/images/gucci bag.jpeg" alt="Gucci Bag">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Bags</span>
+                    <h3>Gucci Bag</h3>
+                    <p class="price">EGP 1100</p>
+                    <button class="order-btn" data-product="Gucci Bag">
+                        Add to Cart →
+                    </button>
+                </div>
+            </article>
+
+
+            <article class="product-card" data-category="wallets">
+                <div class="product-image">
+                    <img src="assets/images/Classic wallet.jpeg" alt="Classic Wallet">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Wallets</span>
+                    <h3>Classic Wallet</h3>
+                    <p class="price">EGP 400</p>
+                    <button class="order-btn" data-product="Classic Wallet">
+                        Add to Cart →
+                    </button>
+                </div>
+            </article>
+
+            
+            <article class="product-card" data-category="wallets">
+                <div class="product-image">
+                    <img src="assets/images/candy girl.jpeg" alt="Candy Girl Wallet">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Wallets</span>
+                    <h3>Candy Girl Wallet</h3>
+                    <p class="price">EGP 500</p>
+                    <button class="order-btn" data-product="Candy Girl Wallet">
+                        Add to Cart →
+                    </button>
+                </div>
+            </article>
+
+            
+            <article class="product-card" data-category="wallets">
+                <div class="product-image">
+                    <img src="assets/images/wallet.jpeg" alt="Mini Wallet">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Wallets</span>
+                    <h3>Mini Wallet</h3>
+                    <p class="price">EGP 200</p>
+                    <button class="order-btn" data-product="Mini Wallet">
+                        Add to Cart →
+                    </button>
+                </div>
+            </article>
+
+            
+            <article class="product-card" data-category="wallets">
+                <div class="product-image">
+                    <img src="assets/images/girly wallet.jpeg" alt="Girly Wallet">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Wallets</span>
+                    <h3>Girly Wallet</h3>
+                    <p class="price">EGP 150</p>
+                    <button class="order-btn" data-product="Girly Wallet">
+                        Add to Cart →
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="mugs">
+                <div class="product-image">
+                    <img src="assets/images/mug.jpeg" alt="Daily Coffee Mug">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Mugs</span>
+                    <h3>Daily Coffee Mug</h3>
+                    <p class="price">EGP 100</p>
+                    <button class="order-btn" data-product="Daily Coffee Mug">
+                        Add to Cart →
+                    </button>
+                </div>
+            </article>
+
+                        <article class="product-card" data-category="mugs">
+                <div class="product-image">
+                    <img src="assets/images/stanley cup.jpeg" alt="Stanley Cup">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Mugs</span>
+                    <h3>Stanley Cup</h3>
+                    <p class="price">EGP 600</p>
+                    <button class="order-btn" data-product="Stanley Cup">
+                        Add to Cart →
+                    </button>
+                </div>
+            </article>
+
+                        <article class="product-card" data-category="mugs">
+                <div class="product-image">
+                    <img src="assets/images/starbucks mug.jpeg" alt="Starbucks Mug">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Mugs</span>
+                    <h3>Starbucks Mug</h3>
+                    <p class="price">EGP 400</p>
+                    <button class="order-btn" data-product="Starbucks Mug">
+                        Add to Cart →
+                    </button>
+                </div>
+            </article>
+
+                        <article class="product-card" data-category="mugs">
+                <div class="product-image">
+                    <img src="assets/images/straw cups.jpeg" alt="Straw Cup">
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Mugs</span>
+                    <h3>Straw Cup</h3>
+                    <p class="price">EGP 200</p>
+                    <button class="order-btn" data-product="Straw Cup">
+                        Add to Cart →
+                    </button>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <a href="index.html#home" class="footer-logo">Habiglow.</a>
+
+        <p>Little Details, Big Difference.</p>
+
+        <div class="footer-links">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#categories">Categories</a>
+            <a href="category.html">Shop</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 Habiglow. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- Cart -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="cart-close" id="cartClose" aria-label="Close cart">✕</button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-footer" id="cartFooter">
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotal">EGP 0</strong>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Checkout on WhatsApp →</button>
+            <button class="clear-cart-btn" id="clearCart">Clear cart</button>
+        </div>
+
+    </aside>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+
+    <script src="script.js"></script>
+
+    <script>
+        // Show only the products of the chosen category
+        const selected = new URLSearchParams(window.location.search).get("cat") || "all";
+
+        const pageInfo = {
+            all:         ["All Products",          "Discover our beautiful collection."],
+            bags:        ["Bags Collection",        "Explore our beautiful bags."],
+            wallets:     ["Wallets Collection",     "Find your perfect everyday wallet."],
+            accessories: ["Accessories Collection", "Discover unique accessories."],
+            mugs:        ["Mugs Collection",        "Find your favorite mugs."]
+        };
+
+        const current = pageInfo[selected] ? selected : "all";
+
+        document.title = pageInfo[current][0] + " | Habiglow";
+        document.getElementById("products-title").textContent = pageInfo[current][0];
+        document.getElementById("products-description").textContent = pageInfo[current][1];
+
+        document.querySelectorAll(".product-card").forEach(card => {
+            if (current !== "all" && card.dataset.category !== current) {
+                card.style.display = "none";
+            }
+        });
+
+        document.querySelectorAll("#categoryLinks .filter-btn").forEach(link => {
+            link.classList.toggle("active", link.dataset.cat === current);
+        });
+    </script>
+
+</body>
+</html>
